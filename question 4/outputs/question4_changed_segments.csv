@@ -1,2 +1,0 @@
-﻿segment_index,segment_url_link,pivot_name,pivot_text,human_normalized,corrected_reference,change_log
-11,https://storage.googleapis.com/testing_audio_for_josh/bcmk_TR/hindi/ch_696260_203.52_205.56.wav,Model H,बहुत प्योर हार्ट रहता है सबका,हम्म बहुत प्योर हार्ट रहता है सबका,बहुत प्योर हार्ट रहता है सबका,"[{""type"": ""insertion"", ""position"": 0, ""chosen_phrase"": """", ""confidence_band"": ""high"", ""score"": 1.9, ""asr_support_count"": 1, ""human_support"": true, ""reason"": ""human_only_filler_insertion"", ""alternatives"": {""हम्म"": [""Human"", ""Model i""]}}]"
