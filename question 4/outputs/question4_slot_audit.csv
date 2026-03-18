@@ -1,0 +1,2 @@
+﻿segment_index,segment_url_link,pivot_name,change_type,start,end,pivot_phrase,human_phrase,chosen_phrase,confidence_band,score,asr_support_count,human_support,reason,alternatives
+11,https://storage.googleapis.com/testing_audio_for_josh/bcmk_TR/hindi/ch_696260_203.52_205.56.wav,Model H,insertion,0,0,,,,high,1.9,1,True,human_only_filler_insertion,"{""हम्म"": [""Human"", ""Model i""]}"

@@ -1,0 +1,51 @@
+{
+  "input_words_path": "C:\\Users\\Lenovo\\Downloads\\Unique Words Data.xlsx",
+  "manifest_path": "C:\\Users\\Lenovo\\Downloads\\clean_manifest.csv",
+  "total_words": 177508,
+  "correct_spelling_count": 166827,
+  "incorrect_spelling_count": 10681,
+  "reason_code_breakdown": {
+    "valid_devanagari_conservative_keep": 128676,
+    "possible_transliteration_or_name": 22446,
+    "seen_frequently_in_corpus": 8804,
+    "multi_word_tokenization_artifact": 5991,
+    "seen_multiple_times_in_corpus": 4119,
+    "invalid_devanagari_shape": 2205,
+    "valid_hyphenated_compound": 2062,
+    "non_devanagari_residue": 1129,
+    "plausible_devanagari_transliteration": 648,
+    "script_or_numeric_noise:digit": 520,
+    "repetition_or_tokenization_noise": 364,
+    "duplicated_word_sequence": 287,
+    "script_or_numeric_noise:mixed_digit_devanagari": 99,
+    "short_token_conservative_keep": 72,
+    "non_lexical_token": 45,
+    "script_or_numeric_noise:other_script": 41
+  },
+  "manifest_stats": {
+    "rows_seen": 104,
+    "rows_with_text": 104,
+    "tokens_indexed": 107348
+  },
+  "fetched_context": false,
+  "runtime_seconds": 46.28,
+  "current_classification_logic": {
+    "incorrect_if": [
+      "empty_or_punctuation_only",
+      "script_or_numeric_noise",
+      "runaway_or_repeated_noise",
+      "duplicated_or_multiword_tokenization_artifact",
+      "non_devanagari_residue",
+      "invalid_devanagari_shape"
+    ],
+    "correct_if": [
+      "frequent_in_corpus",
+      "seen_multiple_times_in_corpus",
+      "valid_hyphenated_compound",
+      "plausible_transliteration",
+      "possible_transliteration_or_name",
+      "short_token_conservative_keep",
+      "valid_devanagari_conservative_keep"
+    ]
+  }
+}
