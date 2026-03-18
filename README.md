@@ -103,12 +103,12 @@ Final method: **word-level alignment with subword-aware equivalence support**.
 
 ### Q4 Model-Wise WER Results
 
+
 | model   |   baseline_wer |   corrected_wer |   wer_delta |
+| :---    |      :---:     |      :---:      |    :---:    |
 | Model H |         0.0269 |          0.0257 |     -0.0012 |
 | Model i |         0      |          0      |      0      |
 | Model k |         0.0489 |          0.0379 |     -0.011  |
 | Model l |         0.066  |          0.0551 |     -0.0109 |
 | Model m |         0.1271 |          0.1016 |     -0.0255 |
 | Model n |         0.0807 |          0.0636 |     -0.017  |
-
-
